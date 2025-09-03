@@ -1,11 +1,11 @@
 {
 	"schemaVersion": 1,
-	"id": "modid",
+	"id": "stcat-study-mod",
 	"version": "${version}",
-	"name": "Example mod",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"name": "Stcat Study Mod",
+	"description": "Study Mixin!",
 	"authors": [
-		"Me!"
+		"stcat"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
@@ -16,22 +16,22 @@
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.example.ExampleMod"
+          "io.stcat.jake48.stcatstudymod.StcatStudyMod"
 		],
 		"client": [
-			"com.example.ExampleModClient"
+          "io.stcat.jake48.stcatstudymod.StcatStudyModClient"
 		]
 	},
 	"mixins": [
-		"modid.mixins.json",
+		"stcat-study-mod.mixins.json",
 		{
-			"config": "modid.client.mixins.json",
+			"config": "stcat-study-mod.client.mixins.json",
 			"environment": "client"
 		}
 	],
 	"depends": {
-		"fabricloader": ">=0.16.14",
-		"minecraft": "~1.21.8",
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
 		"java": ">=21",
 		"fabric-api": "*"
 	},

@@ -1,9 +1,9 @@
 {
 	"required": true,
-	"package": "com.example.mixin",
+	"package": "io.stcat.jake48.stcatstudymod.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ExampleMixin"
+      "StcatStudyModMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
